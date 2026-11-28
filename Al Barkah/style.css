@@ -1,0 +1,849 @@
+
+/* =========================
+   AL BARKAH BOUTIQUE
+   PREMIUM DESIGN
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --maroon: #541c2b;
+    --dark-maroon: #35121d;
+    --gold: #b99555;
+    --ivory: #f8f4ec;
+    --white: #ffffff;
+    --text: #38302c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--text);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 95px;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--ivory);
+    border-bottom: 1px solid #e5dac7;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--maroon);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.appointment {
+    text-decoration: none;
+    background: var(--maroon);
+    color: white;
+    padding: 15px 22px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.appointment:hover {
+    background: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    padding: 75px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    background: #f1e9dc;
+}
+
+.hero-content {
+    max-width: 550px;
+    animation: fadeUp 1s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.2;
+    font-weight: 500;
+    color: var(--maroon);
+    margin-bottom: 25px;
+}
+
+.hero h1 em {
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 2;
+    color: #71665e;
+    margin-bottom: 35px;
+}
+
+.gold-button {
+    display: inline-block;
+    background: var(--maroon);
+    color: white;
+    padding: 18px 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.gold-button:hover {
+    background: var(--gold);
+    transform: translateY(-4px);
+}
+
+/* HERO IMAGE PLACEHOLDER */
+
+.hero-image {
+    height: 480px;
+    background: linear-gradient(
+        145deg,
+        #6d3844,
+        #35121d,
+        #a47c51
+    );
+    padding: 18px;
+    box-shadow: 0 25px 60px #35121d30;
+    animation: fadeUp 1.3s ease;
+}
+
+.image-frame {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #d1ad72;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f5e5c8;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    letter-spacing: 4px;
+}
+
+/* COLLECTION */
+
+.collection {
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.collection h2,
+.instagram h2,
+.atelier h2,
+.reviews h2,
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--maroon);
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: #81746b;
+    font-size: 13px;
+    margin-bottom: 50px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* OTHER SECTIONS */
+
+.instagram,
+.reviews {
+    padding: 90px 8%;
+    text-align: center;
+    background: #eee5d8;
+}
+
+.atelier {
+    padding: 120px 10%;
+    text-align: center;
+}
+
+.atelier p:not(.eyebrow),
+.contact p:not(.eyebrow) {
+    color: #81746b;
+    line-height: 2;
+}
+
+.contact {
+    padding: 100px 8%;
+    text-align: center;
+    background: #eee5d8;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background: var(--dark-maroon);
+    color: white;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .appointment {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .collection h2,
+    .atelier h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+}
+.hero-image {
+    padding: 0;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* PRODUCT COLLECTION */
+
+.product-card {
+    text-align: left;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-image {
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 25px;
+    border: 8px solid #fff;
+}
+
+.product-1 {
+    background: linear-gradient(145deg, #71313d, #d1a67e, #431b29);
+}
+
+.product-2 {
+    background: linear-gradient(145deg, #c7a77c, #ede0c9, #806044);
+}
+
+.product-3 {
+    background: linear-gradient(145deg, #263c36, #b9a17a, #492a30);
+}
+
+.product-image span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #fff;
+    color: #541c2b;
+    padding: 10px 14px;
+    font-size: 11px;
+}
+
+.product-card p {
+    color: #b99555;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #541c2b;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.product-card a {
+    color: #541c2b;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border-bottom: 1px solid #b99555;
+    padding-bottom: 5px;
+}
+
+/* SIX DRESS COLLECTION */
+
+.product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.product-image {
+    height: 430px;
+    overflow: hidden;
+    position: relative;
+    background: #eee5d8;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-image span {
+    z-index: 2;
+}
+
+@media (max-width: 850px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ATELIER SECTION */
+
+.atelier {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: 110px 9%;
+    background: #f8f4ec;
+}
+
+.atelier-image {
+    height: 520px;
+    overflow: hidden;
+}
+
+.atelier-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.atelier-image:hover img {
+    transform: scale(1.05);
+}
+
+.atelier-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: #541c2b;
+    font-size: 46px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.atelier-content > p:not(.eyebrow) {
+    color: #81746b;
+    font-size: 14px;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+
+/* INSTAGRAM GALLERY */
+
+.instagram {
+    padding: 100px 7%;
+    background: #eee5d8;
+    text-align: center;
+}
+
+.instagram h2 {
+    margin-bottom: 15px;
+}
+
+.instagram-description {
+    color: #81746b;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.instagram-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.instagram-grid img:hover {
+    transform: translateY(-8px);
+    filter: brightness(0.85);
+}
+
+.instagram-link {
+    display: inline-block;
+    color: #541c2b;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #b99555;
+    padding-bottom: 8px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 850px) {
+
+    .atelier {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .atelier-image {
+        height: 420px;
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .atelier-content h2 {
+        font-size: 34px;
+    }
+
+    .instagram-grid img {
+        height: 220px;
+    }
+}
+
+/* CUSTOMER REVIEWS */
+
+.reviews {
+    padding: 100px 8%;
+    text-align: center;
+    background: #f8f4ec;
+}
+
+.review-intro {
+    color: #81746b;
+    font-size: 13px;
+    margin-bottom: 45px;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.review-card {
+    background: #fff;
+    padding: 40px 25px;
+    border: 1px solid #e8dccb;
+    transition: 0.4s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #541c2b15;
+}
+
+.stars {
+    color: #b99555;
+    font-size: 19px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.review-card p {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #62534b;
+    margin-bottom: 25px;
+}
+
+.review-card h3 {
+    color: #541c2b;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.review-card span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #b99555;
+}
+
+/* CONTACT DETAILS */
+
+.contact {
+    background: #eee5d8;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.contact-description {
+    color: #81746b;
+    font-size: 14px;
+    margin-bottom: 45px;
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.contact-item {
+    padding: 30px 15px;
+    background: #f8f4ec;
+    border: 1px solid #e4d7c4;
+}
+
+.contact-item span {
+    color: #b99555;
+    font-size: 30px;
+}
+
+.contact-item h3 {
+    color: #541c2b;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 15px 0;
+}
+
+.contact-item p {
+    color: #81746b;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .review-grid,
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* WHATSAPP ORDER BUTTONS */
+
+.whatsapp-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.whatsapp-btn,
+.appointment-whatsapp {
+    display: inline-block;
+    padding: 17px 25px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+}
+
+.whatsapp-btn {
+    background: #247c50;
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    background: #185b39;
+    transform: translateY(-4px);
+}
+
+.appointment-whatsapp {
+    background: #541c2b;
+    color: white;
+}
+
+.appointment-whatsapp:hover {
+    background: #b99555;
+    transform: translateY(-4px);
+}
+
+/* PREMIUM FOOTER */
+
+.main-footer {
+    background: #35121d;
+    color: white;
+    text-align: center;
+    padding: 75px 20px 30px;
+}
+
+.main-footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    letter-spacing: 4px;
+    color: #d5b579;
+    margin-bottom: 15px;
+}
+
+.footer-tagline {
+    color: #e8d9c5;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.footer-links a,
+.footer-social a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #d5b579;
+}
+
+.footer-line {
+    height: 1px;
+    background: #b99555;
+    opacity: 0.4;
+    margin: 45px auto 25px;
+    max-width: 900px;
+}
+
+.copyright {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #c9b8a8;
+}
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 5px 20px #0003;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.12);
+}
+
+@media (max-width: 500px) {
+    .main-footer h2 {
+        font-size: 24px;
+    }
+
+    .footer-links,
+    .footer-social {
+        gap: 18px;
+    }
+
+    .floating-whatsapp {
+        right: 15px;
+        bottom: 15px;
+    }
+}
+
+/* CONTACT SECTION FINAL FIX */
+
+.contact {
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.whatsapp-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.whatsapp-btn,
+.appointment-whatsapp {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 52px;
+    padding: 16px 28px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    border: none;
+}
+
+@media (max-width: 500px) {
+    .whatsapp-actions {
+        flex-direction: column;
+    }
+
+    .whatsapp-btn,
+    .appointment-whatsapp {
+        width: 100%;
+    }
+}
